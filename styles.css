@@ -161,11 +161,6 @@ article ul {
     margin: .5em 0;
 }
 
-.language-switch span:first-child {
+.language-switch [aria-current] {
     font-weight: bold;
-}
-
-.language-switch small {
-    color: var(--muted);
-    font-size: .8em;
 }
