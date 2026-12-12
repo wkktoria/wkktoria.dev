@@ -143,3 +143,16 @@ article p {
 article ul {
     margin: 0 0 .5em;
 }
+
+.language-switch {
+    margin: .5em 0;
+}
+
+.language-switch span:first-child {
+    font-weight: bold;
+}
+
+.language-switch small {
+    color: var(--muted);
+    font-size: .8em;
+}
